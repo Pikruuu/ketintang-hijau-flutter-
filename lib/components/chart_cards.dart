@@ -54,6 +54,7 @@ class TrendChartCard extends StatelessWidget {
         boxShadow: AppShadows.card,
       ),
       child: Column(
+        mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Row(
@@ -340,6 +341,7 @@ class DailyVolumeCard extends StatelessWidget {
         boxShadow: AppShadows.card,
       ),
       child: Column(
+        mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Row(
